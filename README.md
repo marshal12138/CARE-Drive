@@ -12,6 +12,11 @@
 
 <p align="center"><sub>* Equal contribution. † Corresponding author.</sub></p>
 
+<p align="center">
+  <a href="https://arxiv.org/pdf/2611.15360"><img src="https://img.shields.io/badge/Paper-Arxiv-red" alt="Paper on arXiv"></a>
+  <a href="https://huggingface.co/maxiao123/CARE-Drive"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Model-yellow" alt="Model on Hugging Face"></a>
+</p>
+
 ## Introduction
 
 <p align="center">
